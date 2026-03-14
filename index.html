@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Things to Do in Philly</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1 id="main-title">Things to Do in Philly</h1>
+      <p>Three upcoming events happening in Philadelphia within the next 30 days.</p>
+    </header>
+
+    <nav>
+      <h2>Quick Links</h2>
+      <ul>
+        <li><a href="#event1">Friday Nights</a></li>
+        <li><a href="#event2">Cherry Blossom Festival</a></li>
+        <li><a href="#event3">Trolley Trail Run</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <section id="event1" class="event-card">
+        <h2>Friday Nights</h2>
+        <p><strong>Date:</strong> March 20, 2026</p>
+        <p><strong>Time:</strong> 5:00 PM – 8:45 PM</p>
+        <p><strong>Location:</strong> Philadelphia Museum of Art, Main Building, Great Stair Hall</p>
+        <p><strong>Tickets:</strong> Free with museum admission. Reservations not required.</p>
+        <p><a href="https://www.philamuseum.org/events/friday-nights" target="_blank">Ticket / event info</a></p>
+        <!-- I found this event on the official Philadelphia Museum of Art events page for Friday Nights. -->
+      </section>
+
+      <section id="event2" class="event-card">
+        <h2>Subaru Cherry Blossom Festival of Greater Philadelphia</h2>
+        <p><strong>Date:</strong> March 28–29, 2026</p>
+        <p><strong>Time:</strong> 10:00 AM – 5:00 PM</p>
+        <p><strong>Location:</strong> Fairmount Park Horticulture Center and Shofuso Japanese Cultural Center, Philadelphia</p>
+        <p><strong>Tickets:</strong> General admission required.</p>
+        <p><a href="https://japanphilly.org/programs/festivals/cbf-2026/" target="_blank">Ticket / event info</a></p>
+        <!-- I found this event on the official Japan America Society of Greater Philadelphia Cherry Blossom Festival page. -->
+      </section>
+
+      <section id="event3" class="event-card">
+        <h2>Trolley Trail Run</h2>
+        <p><strong>Date:</strong> April 1, 2026</p>
+        <p><strong>Time:</strong> 5:45 PM – 7:15 PM</p>
+        <p><strong>Location:</strong> Belmont Plateau, Philadelphia</p>
+        <p><strong>Tickets:</strong> Free, but registration is required.</p>
+        <p><a href="https://myphillypark.org/bl_events/trolley-trail-run-2/" target="_blank">Registration / event info</a></p>
+        <!-- I found this event on the official Fairmount Park Conservancy event page. -->
+      </section>
+    </main>
+
+    <aside>
+      <h2>About This Page</h2>
+      <p>This page highlights arts, culture, and outdoor activities in Philadelphia.</p>
+      <p>All event details were gathered from official event or organization websites.</p>
+    </aside>
+
+    <footer>
+      <p>&copy; 2026 Philly Events Week4Layout</p>
+    </footer>
+  </div>
+</body>
+</html
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #222;
+}
+
+.container {
+  display: grid;
+  grid-template-areas:
+    "header header"
+    "nav nav"
+    "main aside"
+    "footer footer";
+  grid-template-columns: 2fr 1fr;
+  gap: 15px;
+  padding: 15px;
+}
+
+header {
+  grid-area: header;
+  background-color: #0b3d91;
+  color: white;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+nav {
+  grid-area: nav;
+  background-color: #dbeafe;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+}
+
+nav li {
+  margin: 8px 0;
+}
+
+nav a {
+  text-decoration: none;
+  color: #0b3d91;
+  font-weight: bold;
+}
+
+main {
+  grid-area: main;
+}
+
+aside {
+  grid-area: aside;
+  background-color: #fff3cd;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+footer {
+  grid-area: footer;
+  background-color: #0b3d91;
+  color: white;
+  text-align: center;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.event-card {
+  background-color: white;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-left: 6px solid #0b3d91;
+  border-radius: 8px;
+}
+
+#main-title {
+  color: #ffd166;
+}
+
+a:hover {
+  text-decoration: underline;
+}
